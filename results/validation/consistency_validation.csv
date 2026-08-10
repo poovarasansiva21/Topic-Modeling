@@ -1,0 +1,4 @@
+check,status,details
+topic_labels_present,pass,Loaded 5 topic labels
+stability_summary_present,pass,Loaded 5 stability rows
+sentiment_outputs_present,pass,Loaded 4 sentiment rows

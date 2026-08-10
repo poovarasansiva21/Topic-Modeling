@@ -1,0 +1,14 @@
+metric,value
+input_records,4
+output_records,4
+average_original_text_length,58.5
+median_original_text_length,58.0
+average_clean_text_length,58.0
+average_token_count,13.5
+median_token_count,13.5
+vocabulary_size,53
+top_terms,"[('lecture', 2), ('course', 1), ('structure', 1), ('easy', 1), ('follow', 1), ('flexible', 1), ('course_structure', 1), ('structure_easy', 1), ('easy_follow', 1), ('follow_flexible', 1), ('course_structure_easy', 1), ('structure_easy_follow', 1), ('easy_follow_flexible', 1), ('platform', 1), ('video', 1), ('useful', 1), ('quizz', 1), ('repetitive', 1), ('platform_video', 1), ('video_useful', 1)]"
+candidate_domain_stopwords,[]
+protected_terms,"['online', 'learning', 'education', 'course', 'student']"
+use_bigrams,True
+use_trigrams,True

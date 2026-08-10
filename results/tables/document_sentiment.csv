@@ -1,0 +1,5 @@
+document_id,text,dominant_topic,topic_label,sentiment,compound_score,positive_score,neutral_score,negative_score,source,date
+1,The course structure was easy to follow and flexible.,4,Discussion Forums,positive,0.5859,0.407,0.593,0.0,reviews,2024-01-15
+2,"The platform videos were useful, but the quizzes were repetitive.",2,Video Lectures,negative,-0.1406,0.157,0.643,0.201,reviews,2024-02-10
+3,"I like the lecture pacing, but the discussion forum felt empty.",4,Discussion Forums,negative,-0.1154,0.135,0.695,0.17,reddit,2024-03-05
+reddit-1,Online learning helps me revisit lectures after work.,0,Online Learning,positive,0.3818,0.271,0.729,0.0,reddit,2024-05-01

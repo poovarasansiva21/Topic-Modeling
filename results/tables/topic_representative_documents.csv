@@ -1,0 +1,21 @@
+topic_id,document_id,topic_probability,source,date,text
+0,reddit-1,0.984574019908905,reddit,2024-05-01,Online learning helps me revisit lectures after work.
+0,1,0.0053007472306489944,reviews,2024-01-15,The course structure was easy to follow and flexible.
+0,2,0.005300735589116812,reviews,2024-02-10,"The platform videos were useful, but the quizzes were repetitive."
+0,3,0.004261469934135675,reddit,2024-03-05,"I like the lecture pacing, but the discussion forum felt empty."
+1,1,0.0020586566533893347,reviews,2024-01-15,The course structure was easy to follow and flexible.
+1,2,0.0020586522296071053,reviews,2024-02-10,"The platform videos were useful, but the quizzes were repetitive."
+1,3,0.001655031112022698,reddit,2024-03-05,"I like the lecture pacing, but the discussion forum felt empty."
+1,reddit-1,0.001655028434470296,reddit,2024-05-01,Online learning helps me revisit lectures after work.
+2,2,0.9807466864585876,reviews,2024-02-10,"The platform videos were useful, but the quizzes were repetitive."
+2,1,0.005234804470092058,reviews,2024-01-15,The course structure was easy to follow and flexible.
+2,3,0.004208454862236977,reddit,2024-03-05,"I like the lecture pacing, but the discussion forum felt empty."
+2,reddit-1,0.004208447877317667,reddit,2024-05-01,Online learning helps me revisit lectures after work.
+3,1,0.002057764446362853,reviews,2024-01-15,The course structure was easy to follow and flexible.
+3,2,0.00205775978974998,reviews,2024-02-10,"The platform videos were useful, but the quizzes were repetitive."
+3,3,0.0016543136443942785,reddit,2024-03-05,"I like the lecture pacing, but the discussion forum felt empty."
+3,reddit-1,0.0016543109668418765,reddit,2024-05-01,Online learning helps me revisit lectures after work.
+4,3,0.988220751285553,reddit,2024-03-05,"I like the lecture pacing, but the discussion forum felt empty."
+4,1,0.9853480458259583,reviews,2024-01-15,The course structure was easy to follow and flexible.
+4,2,0.009836188517510891,reviews,2024-02-10,"The platform videos were useful, but the quizzes were repetitive."
+4,reddit-1,0.007908214814960957,reddit,2024-05-01,Online learning helps me revisit lectures after work.

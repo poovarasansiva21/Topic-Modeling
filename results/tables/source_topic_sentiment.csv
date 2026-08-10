@@ -1,0 +1,5 @@
+source,topic,topic_label,positive,neutral,negative,average_sentiment
+reddit,0,Online Learning,1,0,0,0.3818
+reddit,4,Discussion Forums,0,0,1,-0.1154
+reviews,2,Video Lectures,0,0,1,-0.1406
+reviews,4,Discussion Forums,1,0,0,0.5859

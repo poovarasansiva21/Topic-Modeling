@@ -1,0 +1,12 @@
+name: topic-modeling
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pandas=3.0.5
+  - numpy=2.4.6
+  - scipy=1.18.0
+  - matplotlib=3.11.1
+  - streamlit=1.61.1
+  - gensim=4.4.0
+  - python-docx=1.2.0

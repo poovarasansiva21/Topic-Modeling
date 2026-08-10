@@ -1,0 +1,17 @@
+Phase 7 — Topic Evaluation Summary
+========================================
+Selected K              : 5
+Number of documents     : 4
+Evaluation sample size  : 4
+Mean c_v coherence      : 0.4058
+Min  c_v coherence      : 0.3163
+Max  c_v coherence      : 0.5642
+Std  c_v coherence      : 0.0862
+Topic diversity@10      : 0.8000
+Topic diversity@20      : 0.8000
+Perplexity              : 25.4568
+Model path              : C:\Users\Harish\OneDrive\Desktop\topic modeling\models\lda\lda_model.gensim
+Dictionary path         : C:\Users\Harish\OneDrive\Desktop\topic modeling\models\lda\lda_dictionary.gensim
+Timestamp               : 2026-08-06T17:08:38.481666+00:00
+
+WARNING: SYNTHETIC TEST DATA IS CURRENTLY ACTIVE.

@@ -1,0 +1,11 @@
+path,exists,is_dir,is_file,size,readable
+C:\Users\Harish\OneDrive\Desktop\topic modeling\results\tables\document_topic_table.csv,True,False,True,195,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\results\tables\topic_labels.csv,True,False,True,969,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\results\tables\stability_summary.csv,True,False,True,183,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\results\reports\artifact_validation_report.md,True,False,True,193,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\results\reports\checksums.csv,True,False,True,10215,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\results\figures\topic_stability_heatmap.png,True,False,True,116760,False
+C:\Users\Harish\OneDrive\Desktop\topic modeling\paper\paper.md,True,False,True,5929,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\paper\paper.docx,True,False,True,38861,False
+C:\Users\Harish\OneDrive\Desktop\topic modeling\requirements.txt,True,False,True,160,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\environment.yml,True,False,True,221,True

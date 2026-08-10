@@ -1,0 +1,2 @@
+source_A,source_B,jaccard_similarity,cosine_similarity,shared_topics,unique_topics
+reddit,reviews,0.333333,0.5,Discussion Forums,"Online Learning, Video Lectures"

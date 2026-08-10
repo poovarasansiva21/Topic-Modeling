@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "A Multi-Source Temporal and Sentiment-Aware LDA Framework with Topic Stability Analysis for Online Education"
+authors:
+  - family-names: "Author"
+    given-names: "Anonymous"
+    affiliation: "Institution"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+identifiers:
+  - type: doi
+    value: "10.0000/placeholder"
+repository-code: "https://github.com/your-org/your-repo"
+license: "MIT"
+keywords:
+  - topic modeling
+  - lda
+  - online education
+  - temporal analysis
+  - sentiment analysis
+preferred-citation:
+  type: article
+  title: "A Multi-Source Temporal and Sentiment-Aware LDA Framework with Topic Stability Analysis for Online Education"
+  authors:
+    - family-names: "Author"
+      given-names: "Anonymous"
+      affiliation: "Institution"
+  year: 2026
+  repository-code: "https://github.com/your-org/your-repo"

@@ -1,0 +1,3 @@
+metric,top_n,value
+diversity@10,10,0.8
+diversity@20,20,0.8

@@ -1,0 +1,4 @@
+topic_id,topic_label,positive_documents,neutral_documents,negative_documents,average_compound,average_positive,average_neutral,average_negative,document_count
+0,Online Learning,1,0,0,0.3818,0.271,0.729,0.0,1
+2,Video Lectures,0,0,1,-0.1406,0.157,0.643,0.201,1
+4,Discussion Forums,1,0,1,0.23525,0.271,0.644,0.085,2

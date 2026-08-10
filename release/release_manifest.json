@@ -1,0 +1,12 @@
+{
+  "project_name": "Topic Modeling of Online Education using LDA",
+  "version": "1.0.0",
+  "date": "2026-08-07",
+  "python_version": "3.11.9",
+  "number_of_modules": 76,
+  "number_of_notebooks": 31,
+  "number_of_reports": 8,
+  "number_of_figures": 37,
+  "number_of_tables": 29,
+  "number_of_models": 7
+}

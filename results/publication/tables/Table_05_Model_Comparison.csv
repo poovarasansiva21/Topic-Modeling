@@ -1,0 +1,5 @@
+model,K,coherence_cv,topic_diversity_at_10,training_time_seconds,num_topics,notes
+LDA,5,0.4057956429590618,0.8,0.0210065999999642,5,Baseline model. Loaded from disk.
+NMF,5,0.3379657440849645,0.44,0.02023460005875677,5,TF-IDF + NMF (scikit-learn).
+LSA,5,0.17291220746395466,0.55,0.006144499988295138,5,TF-IDF + TruncatedSVD (scikit-learn).
+BERTopic,Not applicable,Not calculated,Not calculated,Not applicable,Not applicable,BERTopic not applicable on this dataset: Cannot use scipy.linalg.eigh for sparse A with k >= N. Use scipy.linalg.eigh(A.toarray()) or reduce k.. BERTopic requires more documents than topics for UMAP dimensionality reduction. Will work correctly on a real research dataset.

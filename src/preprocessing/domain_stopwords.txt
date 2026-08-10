@@ -1,0 +1,3 @@
+# Optional domain-specific stopwords for review.
+# Leave this file empty unless frequency analysis justifies removal.
+# Do not remove protected terms such as online, learning, education, course, or student without review.

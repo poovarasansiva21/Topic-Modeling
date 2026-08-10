@@ -1,0 +1,17 @@
+path,exists,is_dir,is_file,size,readable
+C:\Users\Harish\OneDrive\Desktop\topic modeling\src,True,True,False,,False
+C:\Users\Harish\OneDrive\Desktop\topic modeling\notebooks,True,True,False,,False
+C:\Users\Harish\OneDrive\Desktop\topic modeling\models,True,True,False,,False
+C:\Users\Harish\OneDrive\Desktop\topic modeling\dashboard,True,True,False,,False
+C:\Users\Harish\OneDrive\Desktop\topic modeling\paper,True,True,False,,False
+C:\Users\Harish\OneDrive\Desktop\topic modeling\docs,True,True,False,,False
+C:\Users\Harish\OneDrive\Desktop\topic modeling\data,True,True,False,,False
+C:\Users\Harish\OneDrive\Desktop\topic modeling\results,True,True,False,,False
+C:\Users\Harish\OneDrive\Desktop\topic modeling\requirements.txt,True,False,True,160.0,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\environment.yml,True,False,True,221.0,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\README.md,True,False,True,1175.0,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\LICENSE,True,False,True,1079.0,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\run_phase18.py,True,False,True,881.0,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\run_phase18.bat,True,False,True,158.0,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\run_dashboard.py,True,False,True,361.0,True
+C:\Users\Harish\OneDrive\Desktop\topic modeling\run_dashboard.bat,True,False,True,270.0,True

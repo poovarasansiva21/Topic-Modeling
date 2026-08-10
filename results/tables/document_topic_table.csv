@@ -1,0 +1,5 @@
+document_id,dominant_topic,topic_probability,date,source
+1,4,0.985348,2024-01-15,reviews
+2,2,0.980747,2024-02-10,reviews
+3,4,0.988221,2024-03-05,reddit
+reddit-1,0,0.984574,2024-05-01,reddit

@@ -1,0 +1,5 @@
+metric,test,statistic,p_value,confidence_interval,effect_size,interpretation,mean,median,std,variance,min,max
+Topic Coherence,descriptive_only,,,"[0.3395, 0.4883]",,Descriptive statistics only; no paired comparison available.,0.4057956429590618,0.3997941513995773,0.09637045845613795,0.009287265263046211,0.3162803610819763,0.56418213488014
+Topic Diversity,descriptive_only,,,"[0.8000, 0.8000]",,Descriptive statistics only; no paired comparison available.,0.8,0.8,0.0,0.0,0.8,0.8
+Topic Stability,descriptive_only,,,"[0.1000, 0.1000]",,Descriptive statistics only; no paired comparison available.,0.10000000000000002,0.1,1.4163957869901234e-17,2.006177025403371e-34,0.1,0.1
+Sentiment Scores,descriptive_only,,,"[-0.1406, 0.3818]",,Descriptive statistics only; no paired comparison available.,0.15881666666666663,0.23525,0.26945682554601086,0.07260698083333333,-0.1406,0.3818

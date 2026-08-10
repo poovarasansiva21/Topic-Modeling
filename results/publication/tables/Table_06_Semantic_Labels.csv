@@ -1,0 +1,6 @@
+topic_id,top_words,automatic_label,manual_label,final_label,confidence_score
+0,lecture work work help revisit lecture learn help revisit revisit online online learn help learn help revisit revisit lecture work,Online Learning,,Online Learning,0.489599
+1,lecture quizz repetitive structure easy follow course structure easy repetitive learn help course structure platform video useful video structure,Video Lectures,,Video Lectures,0.702263
+2,video useful quizz video useful useful useful quizz video platform useful quizz repetitive quizz quizz repetitive platform video,Video Lectures,,Video Lectures,0.477397
+3,lecture course structure structure lecture pac discussion repetitive platform video easy quizz repetitive structure easy follow flexible,Video Lectures,,Video Lectures,0.685011
+4,lecture pac pac discussion structure easy discussion forum like like lecture pac discussion forum forum felt follow flexible,Discussion Forums,,Discussion Forums,0.649552

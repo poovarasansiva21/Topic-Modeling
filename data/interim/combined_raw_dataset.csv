@@ -1,0 +1,5 @@
+course,date,id,language,platform,rating,source,text,text_clean,text_length,parsed_date,year,is_missing_text,is_empty_text,is_duplicate_id,is_duplicate_text,is_invalid_date,is_short_text,is_suspicious,remove_reason
+Introduction to Python,2024-01-15,1,en,Coursera,5.0,reviews,The course structure was easy to follow and flexible.,The course structure was easy to follow and flexible.,53,2024-01-15,2024,False,False,False,False,False,False,False,
+Data Science Basics,2024-02-10,2,en,Coursera,4.0,reviews,"The platform videos were useful, but the quizzes were repetitive.","The platform videos were useful, but the quizzes were repetitive.",65,2024-02-10,2024,False,False,False,False,False,False,False,
+Online Learning Discussion,2024-03-05,3,en,Reddit,,reddit,"I like the lecture pacing, but the discussion forum felt empty.","I like the lecture pacing, but the discussion forum felt empty.",63,2024-03-05,2024,False,False,False,False,False,False,False,
+Self-paced Learning,2024-05-01,reddit-1,en,Reddit,,reddit,Online learning helps me revisit lectures after work.,Online learning helps me revisit lectures after work.,53,2024-05-01,2024,False,False,False,False,False,False,False,
